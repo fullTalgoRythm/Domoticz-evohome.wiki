@@ -30,3 +30,5 @@ _Reading the binding message_
     uint16_t nCmd;
     CEvohomeID idDev;
     msg.Get(nDevNo).Get(nCmd).Get(idDev);
+
+This concept could potentially be extended using an container class where you can add objects derived from CEvohomeDataType. You could then iterate through the container calling decode / encode as required to read / write a message.
