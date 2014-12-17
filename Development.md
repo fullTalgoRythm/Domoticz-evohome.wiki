@@ -4,27 +4,27 @@ Debug logging can be turned on by setting m_bDebug=true in evohome.cpp which wil
 
 If you are a C++ programmer then extending should be fairly straightforward as the class has been abstracted. For example...
 
-# Adding a new message handler
+**Adding a new message handler**
 
     RegisterDecoder(cmdZoneWindow,boost::bind(&CEvohome::DecodeZoneWindow,this, _1));
 
-# Sending a message can be done in a single line of code
+**Sending a message can be done in a single line of code**
 
     AddSendQueue(CEvohomeMsg(CEvohomeMsg::pktreq,GetControllerID(),cmdZoneName).Add(nZone).Add(uint8_t(0)));
 
-# Decoding messages
+**Decoding messages**
 
-## Reading the window function message (3 bytes)
+_Reading the window function message (3 bytes)_
 
     uint8_t nWindow,nMisc;
     msg.Get(tsen.EVOHOME2.zone).Get(nWindow).Get(nMisc);
 
-## Reading 2 dates 1 after the other starting at offset 10
+_Reading 2 dates 1 after the other starting at offset 10_
 
     CEvohomeDate edt,edt2;
     msg.Get(edt,10).Get(edt2);
 
-## Reading the binding message
+_Reading the binding message_
 
     uint8_t nDevNo;
     uint16_t nCmd;
