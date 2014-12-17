@@ -1,8 +1,8 @@
 If you have an HGI80 / HGS80 then this is probably a good place to do some evohome hacking. The evohome class in domoticz/hardware/evohome.cpp contains details about the messages used to communicate with evohome and the other devices that make up the system.
 
-Debug logging can be turned on by setting m_bDebug=true in evohome.cpp which will allow you to see more detail about your system including the heat demand from the zones and the controller as well as when the relays turn on and off.
+Debug logging can be turned on by setting **m_bDebug=true** in evohome.cpp which will allow you to see more detail about your system including the heat demand from the zones and the controller as well as when the relays turn on and off.
 
-If you are a C++ programmer then extending should be fairly straightforward as the class has been abstracted. For example...
+If you are a C++ programmer then extending the code should be relatively straightforward.
 
 **Adding a new message handler**
 
