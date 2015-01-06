@@ -1,5 +1,7 @@
 Welcome to the Domoticz-evohome wiki!
 
+This has now been merged please see http://www.domoticz.com/wiki/Evohome for more details.
+
 Control your evohome heating controller via the Domoticz home automation / domotica system. This allows you to automate actions such as updating the heating mode when you set your alarm. You can also monitor and control evohome direct from a browser on your local network.
 
 Now includes support for the HGI80 for direct control of your evohome controller. Alternately you can still use the remote gateway via the python api and the Honeywell Total Connect web site.
